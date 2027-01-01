@@ -48,7 +48,7 @@ anyhow = "1"
 ureq = { version = "3.4", default-features = false, features = ["rustls"], optional = true }
 base64 = "0.23"
 clap = { version = "4", features = ["derive"] }
-rpassword = "7"
+rpassword = "8"
 
 # CMS and x509-tsp still use the `der` 0.7 / `x509-cert` 0.2 generation. myna-card uses
 # x509-cert 0.3; only encoded DER crosses that boundary.
